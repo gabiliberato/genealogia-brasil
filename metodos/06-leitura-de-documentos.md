@@ -63,6 +63,29 @@ Exemplo inventado: a transcrição diz "filha de Simão Curió e de Clara Sabiá
 
 *Engana* porque o "digo" também corrige data, idade e lugar: leia o que vem logo antes e logo depois. Testado em 26/12/2026, num batismo do começo do século 20: a transcrição do FamilySearch dava os pais errados, nós descartamos a página por causa disso, e a imagem mostrou a correção. Dica de [viniciusdsandrade](https://github.com/viniciusdsandrade), no [PR 305](https://github.com/jotage0410/genealogia-brasil/pull/305).
 
+## Varrer um livro inteiro pela coluna da margem
+
+Serve quando você precisa achar um sobrenome num livro de dezenas ou centenas de imagens, e esse livro não tem índice, não tem transcrição e não entra na busca por texto.
+
+Muitos livros do século XIX trazem, na margem esquerda de cada assento, **o sobrenome em letra grande**, escrito pelo próprio pároco. Era o índice dele. Dá para ler só essa coluna e pular o resto.
+
+1. Abra a imagem no maior tamanho que o site der.
+2. **Clique uma vez sobre a imagem, para ir ao tamanho nativo.** Sem esse clique a letra antiga não se lê, por mais que você amplie depois: ampliar uma imagem já reduzida só aumenta o borrão.
+3. Vá ao canto superior esquerdo e recorte **só a faixa da margem**, uma tira estreita e alta. A página inteira vira uma lista de sobrenomes.
+4. Repita na página da direita.
+5. Só abra o assento inteiro quando a margem trouxer algo parecido com o que você procura. Procure a **raiz** do nome, não a grafia exata.
+
+Exemplo inventado. Você procura Jatobá num livro de óbitos de 1819 a 1821, com 66 páginas e sem índice. Em vez de ler assento por assento, lê 66 tiras de margem e para só nas três que trazem `Jatobá`, `Jatubá` e `Jatoba`.
+
+Quando engana:
+
+- Nem todo assento tem margem. Se a tira mostrar um vão sem nome, confira o corpo da página.
+- A margem traz **quem nasceu, casou ou morreu**, e não os pais, os padrinhos e as testemunhas. Para esses não há atalho: é ler o assento.
+- Página em **tabela**, como a relação de mortos a bordo de um navio, não tem margem. Aí amplie a coluna dos nomes e assuma que a leitura é menos segura.
+- A tira não diz o ano. Confira a data em uma página a cada tantas, para saber onde você está no livro.
+
+Testado em 29/12/2026, num livro de óbitos de colônia de 1819 a 1821: 66 páginas varridas em poucas rodadas, com mais de 150 sobrenomes legíveis só pela margem.
+
 ## Quando há dois livros do mesmo ato
 
 Uma cópia enviada a outra repartição pode resumir o registro. Se faltar o nome do pai, procure o livro da própria igreja. Os números dos assentos podem mudar de uma versão para outra.
